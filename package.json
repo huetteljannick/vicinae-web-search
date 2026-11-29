@@ -1,0 +1,84 @@
+{
+  "$schema": "https://raw.githubusercontent.com/vicinaehq/vicinae/refs/heads/main/extra/schemas/extension.json",
+  "name": "web-search",
+  "description": "Search the web using the most popular search engines.",
+  "categories": [],
+  "license": "MIT",
+  "author": "huetteljannick",
+  "contributors": [],
+  "scripts": {
+    "build": "vici build",
+    "dev": "vici develop",
+    "format": "biome format --write src",
+    "lint": "vici lint"
+  },
+  "dependencies": {
+    "@vicinae/api": "^0.30.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.3.2",
+    "typescript": "^5.9.2"
+  },
+  "icon": "extension_icon.png",
+  "commands": [
+    {
+      "name": "duckduckgo",
+      "title": "DuckDuckGo",
+      "description": "Search using DuckDuckGo",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search query",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "google",
+      "title": "Google",
+      "description": "Search using Google",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search query",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "youtube",
+      "title": "YouTube",
+      "description": "Search using YouTube",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search query",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "wikipedia",
+      "title": "Wikipedia",
+      "description": "Search using the english Wikipedia",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search query",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "pastContributors": [],
+  "preferences": [],
+  "title": "Web Search"
+}
