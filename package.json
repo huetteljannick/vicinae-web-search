@@ -125,6 +125,21 @@
           "required": true
         }
       ]
+    },
+    {
+      "name": "yahoo",
+      "title": "Yahoo",
+      "description": "Search using Yahoo",
+      "icon": "yahoo.png",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search query",
+          "type": "text",
+          "required": true
+        }
+      ]
     }
   ],
   "pastContributors": [],
