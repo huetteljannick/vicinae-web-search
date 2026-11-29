@@ -155,6 +155,21 @@
           "required": true
         }
       ]
+    },
+    {
+      "name": "brave",
+      "title": "Brave Search",
+      "description": "Search using Brave Search",
+      "icon": "brave.png",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search query",
+          "type": "text",
+          "required": true
+        }
+      ]
     }
   ],
   "pastContributors": [],
