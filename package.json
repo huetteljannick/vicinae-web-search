@@ -76,6 +76,20 @@
           "required": true
         }
       ]
+    },
+    {
+      "name": "bing",
+      "title": "Bing",
+      "description": "Search using Bing",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search query",
+          "type": "text",
+          "required": true
+        }
+      ]
     }
   ],
   "pastContributors": [],
