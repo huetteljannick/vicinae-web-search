@@ -204,6 +204,15 @@
     }
   ],
   "pastContributors": [],
-  "preferences": [],
+  "preferences": [
+    {
+      "name": "wiki-locale",
+      "title": "Wikipedia Locale",
+      "description": "Set the language (according to ISO 639-1) for Wikipedia searches.",
+      "type": "textfield",
+      "default": "en",
+      "required": false
+    }
+  ],
   "title": "Web Search"
 }

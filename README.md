@@ -8,7 +8,10 @@ Type in the name of your preferred search engine, press `ENTER`, type in your se
 
 ## Configuration
 
-Disable the search engines you don't need in the vicinae settings.
+In the vicinae settings, you can:
+
+- disable search engines you don't want
+- set your Wikipedia language (e.g. `de`). English is the default language.
 
 ## Installation
 
