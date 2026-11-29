@@ -140,6 +140,21 @@
           "required": true
         }
       ]
+    },
+    {
+      "name": "startpage",
+      "title": "Startpage",
+      "description": "Search using Startpage",
+      "icon": "startpage.png",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search query",
+          "type": "text",
+          "required": true
+        }
+      ]
     }
   ],
   "pastContributors": [],
