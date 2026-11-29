@@ -170,6 +170,21 @@
           "required": true
         }
       ]
+    },
+    {
+      "name": "kagi",
+      "title": "Kagi",
+      "description": "Search using Kagi",
+      "icon": "kagi.png",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search query",
+          "type": "text",
+          "required": true
+        }
+      ]
     }
   ],
   "pastContributors": [],
