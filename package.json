@@ -90,6 +90,20 @@
           "required": true
         }
       ]
+    },
+    {
+      "name": "qwant",
+      "title": "Qwant",
+      "description": "Search using Qwant",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search query",
+          "type": "text",
+          "required": true
+        }
+      ]
     }
   ],
   "pastContributors": [],
